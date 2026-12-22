@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ultimate Chess Arena</title><link rel="stylesheet" href="style.css">
+<h1>Ultimate Chess Arena</h1>
+<main><section>
+<div id="bclock"></div>
+<div class="play"><div class="bar"><div id="fill"></div></div><div id="board"></div></div>
+<div id="wclock"></div><p><b id="status"></b> <span id="score"></span></p>
+<p id="talk" aria-live="polite"></p><p id="engine"></p>
+</section><aside>
+<fieldset><legend>White</legend><select id="white"></select><input id="wrange" type="range" min="1" max="3200" aria-label="Elo"><input id="welo" type="number" min="1" max="3200"><button id="wreset">1500</button> <span id="wlabel"></span></fieldset>
+<fieldset><legend>Black</legend><select id="black"></select><input id="brange" type="range" min="1" max="3200" aria-label="Elo"><input id="belo" type="number" min="1" max="3200"><button id="breset">1500</button> <span id="blabel"></span></fieldset>
+<label>Depth <input id="depth" type="number" value="12" min="1" max="22"></label>
+<label>Bot time (ms) <input id="time" type="number" value="1000" min="100"></label>
+<label>Minutes <input id="mins" type="number" value="5" min="1"></label>
+<label>Increment (s) <input id="inc" type="number" value="2" min="0"></label>
+<div><button id="new">New game</button><button id="undo">Undo</button><button id="redo">Redo</button><button id="pause">Pause</button><button id="flip">Flip</button><button id="resign">Resign</button><button id="review">Review game</button><button id="restart">Restart engine</button></div>
+<ol id="moves"></ol><div id="report"></div>
+<textarea id="io" rows="3" aria-label="FEN or PGN" placeholder="FEN or PGN"></textarea>
+<div><button id="load">Load FEN</button><button id="fen">Copy FEN</button><button id="import">Import PGN</button><button id="pgn">Export PGN</button></div>
+</aside></main><script type="module" src="app.js"></script></html>
